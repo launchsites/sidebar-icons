@@ -1,0 +1,14 @@
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+dist/
+.swiftpm/
+Package.resolved
+.DS_Store
+Local.xcconfig
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
